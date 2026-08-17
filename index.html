@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mis XV - Juanita</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         MENÚ
+    ====================================================== -->
+
+    <header class="menu">
+
+        <div class="logo">
+            MIS XV
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#evento">Evento</a>
+            <a href="#dresscode">Dress Code</a>
+            <a href="#confirmar">Confirmar</a>
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         CONTENEDOR PRINCIPAL
+    ====================================================== -->
+
+    <main class="contenedor">
+
+
+        <!-- =================================================
+             01 · PORTADA
+        ================================================== -->
+
+
+
+   <section class="portada">
+
+    <!-- VIDEO DE PORTADA -->
+    <video
+        class="video-portada"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+    >
+        <source src="Portada (2).mp4" type="video/mp4">
+    </video>
+
+
+    <!-- BOTÓN DE APERTURA -->
+    <div class="contenido-portada">
+
+        <button class="boton-abrir" id="abrirInvitacion" type="button">
+            ABRIR INVITACIÓN
+            <span class="flecha">↓</span>
+        </button>
+
+    </div>
+
+</section>
+
+
+
+        <!-- =================================================
+             02 · BIENVENIDA
+        ================================================== -->
+
+        <section class="tarjeta reveal" id="bienvenida">
+
+            <div class="contenido">
+
+                <span class="titulo-manuscrito">
+                    Con mucha ilusión
+                </span>
+
+                <h2>
+                    Quiero compartirlo contigo
+                </h2>
+
+                <div class="adorno">
+                    ✦
+                </div>
+
+                <p>
+                    Hay momentos que merecen celebrarse
+                    rodeados de las personas que hacen
+                    especial nuestra historia.
+                </p>
+
+                <p>
+                    Me encantaría que fueras parte de esta
+                    noche tan importante para mí.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             03 · CUENTA REGRESIVA
+        ================================================== -->
+
+        <section class="tarjeta contador reveal">
+
+            <div class="contenido">
+
+                <span class="titulo-manuscrito">
+                    Cada vez falta menos
+                </span>
+
+                <h2>
+                    La cuenta regresiva
+                </h2>
+
+                <div class="contador-grid">
+
+                    <div>
+                        <strong id="dias">
+                            00
+                        </strong>
+
+                        <span>
+                            DÍAS
+                        </span>
+                    </div>
+
+                    <div>
+                        <strong id="horas">
+                            00
+                        </strong>
+
+                        <span>
+                            HORAS
+                        </span>
+                    </div>
+
+                    <div>
+                        <strong id="minutos">
+                            00
+                        </strong>
+
+                        <span>
+                            MINUTOS
+                        </span>
+                    </div>
+
+                    <div>
+                        <strong id="segundos">
+                            00
+                        </strong>
+
+                        <span>
+                            SEGUNDOS
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             05 · RECEPCIÓN
+        ================================================== -->
+
+        <section class="tarjeta reveal">
+
+            <div class="contenido">
+
+                <span class="titulo-manuscrito">
+                    Recepción
+                </span>
+
+                <h2>
+                    Celebración
+                </h2>
+
+                <div class="icono">
+                    <img loading="lazy" sizes="139px" srcset="https://static.wixstatic.com/media/252c20_492c9bd9e19d44e4a3d8ae4ac5f46f34~mv2.png/v1/fill/w_139,h_141,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Sin%20t%C3%ADtulo-1.png 1x, 
+                    https://static.wixstatic.com/media/252c20_492c9bd9e19d44e4a3d8ae4ac5f46f34~mv2.png/v1/fill/w_278,h_282,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Sin%20t%C3%ADtulo-1.png 2x" id="img_comp-l9bj46pb" src=
+                    "https://static.wixstatic.com/media/252c20_492c9bd9e19d44e4a3d8ae4ac5f46f34~mv2.png/v1/fill/w_139,h_141,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Sin%20t%C3%ADtulo-1.png"
+                    alt="Sin título-1.png" style="object-fit:cover" class="gRkIq0 sFiSiq" width="139" height="141">
+                    
+                </div>
+
+                <h3>
+                    Salón de eventos 
+                </h3>
+
+                <p>
+                    Galilea campestre
+                </p>
+
+                <div class="acciones">
+
+                    <span class="hora">
+                        8:00 PM
+                    </span>
+
+                    <a
+                        href="https://www.google.com/maps/place/Galilea+Campestre/@6.1703227,-75.4554113,17z/data=!4m6!3m5!1s0x8e469dc8e5d4b8a3:0x7ec8288f90c551fb!8m2!3d6.1708027!4d-75.453802!16s%2Fg%2F11gfp12fmm?entry=ttu&g_ep=EgoyMDI2MDcyNi4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank"
+                        class="boton-azul"
+                    >
+                        Cómo llegar
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             06 · DRESS CODE
+        ================================================== -->
+
+        <section class="tarjeta reveal" id="dresscode">
+
+            <div class="contenido">
+
+                <span class="titulo-manuscrito">
+                    Dress Code
+                </span>
+
+                <div class="vestido">
+                    <img loading="lazy" sizes="190px" srcset="https://static.wixstatic.com/media/252c20_d9757c05e694432a8af5bbef85652746~mv2.png/v1/crop/x_11,y_0,w_844,h_1000/fill/w_190,h_225,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/dres%20code.png 1x, https://static.wixstatic.com/media/252c20_d9757c05e694432a8af5bbef85652746~mv2.png/v1/crop/x_11,y_0,w_844,h_1000/fill/w_380,h_450,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/dres%20code.png 2x" id="img_comp-l9bhc8lg" src="https://static.wixstatic.com/media/252c20_d9757c05e694432a8af5bbef85652746~mv2.png/v1/crop/x_11,y_0,w_844,h_1000/fill/w_190,h_225,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/dres%20code.png" alt="dres code.png" style="object-fit:cover" class="gRkIq0 sFiSiq" width="190" height="225">
+                </div>
+
+                   <div class="dress-item">
+
+
+    <!-- =========================
+         ADULTOS
+    ========================== -->
+
+    <div class="dress-group">
+
+        <h3 class="dress-category">
+            Adultos
+        </h3>
+
+        <div class="dress-columns">
+
+            <!-- MUJERES -->
+            <div class="dress-option">
+
+                <h4>
+                    Mujeres
+                </h4>
+
+                <p>
+                    Vestido largo
+                </p>
+
+            </div>
+
+
+            <!-- HOMBRES -->
+            <div class="dress-option">
+
+                <h4>
+                    Hombres
+                </h4>
+
+                <p>
+                    Traje formal
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         JÓVENES
+    ========================== -->
+
+    <div class="dress-group">
+
+        <h3 class="dress-category">
+            Jóvenes
+        </h3>
+
+        <div class="dress-columns">
+
+            <!-- MUJERES -->
+            <div class="dress-option">
+
+                <h4>
+                    Mujeres
+                </h4>
+
+                <p>
+                    Vestido negro cóctel
+                </p>
+
+            </div>
+
+
+            <!-- HOMBRES -->
+            <div class="dress-option">
+
+                <h4>
+                    Hombres
+                </h4>
+
+                <p>
+                    Camisa y pantalón negro
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         NOTA
+    ========================== -->
+
+    <div class="dress-note">
+
+        <h3>
+            Nota
+        </h3>
+
+        <p>
+            Para mantener la armonía de la celebración,
+            les pedimos amablemente evitar prendas
+            de color lila y burdeos.
+        </p>
+
+    </div>        
+
+
+                 
+
+
+                
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             07 · RECOMENDACIONES
+        ================================================== -->
+
+       
+
+
+
+        <!-- =================================================
+             08 · MÚSICA
+        ================================================== -->
+
+       <section class="tarjeta reveal">
+
+    <div class="contenido">
+
+        <span class="titulo-manuscrito">
+            Música
+        </span>
+
+        <h2>
+            Una canción especial
+        </h2>
+
+        <div class="reproductor">
+
+            <button id="play" type="button">
+                ▶
+            </button>
+
+            <div>
+                <strong>
+                    Mi canción favorita
+                </strong>
+
+                <span>
+                    Presiona para reproducir
+                </span>
+            </div>
+
+        </div>
+
+        <audio id="musica" loop preload="auto">
+            <source src="musica.mp3" type="audio/mpeg">
+        </audio>
+
+    </div>
+
+</section>
+
+
+
+    
+
+        <!-- =================================================
+             10 · MESA DE REGALOS
+        ================================================== -->
+
+        <section class="tarjeta reveal">
+
+            <div class="contenido">
+
+
+                <h2>
+                    Lluvia de sobres
+                </h2>
+
+                <div class="adorno">
+                    ♡
+                </div>
+
+                <p>
+                    Tu presencia es el mejor regalo.
+                </p>
+
+               
+              
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             11 · CONFIRMACIÓN
+        ================================================== -->
+
+        <section class="tarjeta confirmacion reveal" id="confirmar">
+
+            <div class="contenido">
+
+                <span class="titulo-manuscrito">
+                    Tu compañía es importante
+                </span>
+
+                <h2>
+                    ¿Nos acompañas?
+                </h2>
+
+                <p>
+                    Confirma tu asistencia para que podamos
+                    preparar todo con mucho cariño.
+                </p>
+
+                <a
+                    href="https://wa.me/573223532412"
+                    target="_blank"
+                    class="boton"
+                >
+                    CONFIRMAR ASISTENCIA
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             FOOTER
+        ================================================== -->
+
+        <footer>
+
+            <span>
+                Con amor
+            </span>
+
+            <strong>
+                Juanita
+            </strong>
+
+            <small>
+                · Mis XV años
+            </small>
+
+        </footer>
+
+    </main>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+        /* ==========================================
+           ANIMACIÓN DE TARJETAS
+        ========================================== */
+
+        const tarjetas = document.querySelectorAll(".reveal");
+
+        if ("IntersectionObserver" in window) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                    } else {
+                        entry.target.classList.remove("visible");
+                    }
+                });
+            }, { threshold: 0.15 });
+
+            tarjetas.forEach((tarjeta) => observer.observe(tarjeta));
+        } else {
+            tarjetas.forEach((tarjeta) => tarjeta.classList.add("visible"));
+        }
+
+
+        /* ==========================================
+           CUENTA REGRESIVA
+        ========================================== */
+
+        const fechaEvento = new Date("2026-10-31T19:00:00").getTime();
+
+        function actualizarContador() {
+            const distancia = fechaEvento - Date.now();
+
+            const dias = document.getElementById("dias");
+            const horas = document.getElementById("horas");
+            const minutos = document.getElementById("minutos");
+            const segundos = document.getElementById("segundos");
+
+            if (!dias || !horas || !minutos || !segundos) return;
+
+            if (distancia <= 0) {
+                dias.textContent = "00";
+                horas.textContent = "00";
+                minutos.textContent = "00";
+                segundos.textContent = "00";
+                return;
+            }
+
+            dias.textContent = String(Math.floor(distancia / 86400000)).padStart(2, "0");
+            horas.textContent = String(Math.floor((distancia % 86400000) / 3600000)).padStart(2, "0");
+            minutos.textContent = String(Math.floor((distancia % 3600000) / 60000)).padStart(2, "0");
+            segundos.textContent = String(Math.floor((distancia % 60000) / 1000)).padStart(2, "0");
+        }
+
+        actualizarContador();
+        setInterval(actualizarContador, 1000);
+
+
+        /* ==========================================
+           MÚSICA
+        ========================================== */
+
+        const musica = document.getElementById("musica");
+        const play = document.getElementById("play");
+        const botonAbrir = document.getElementById("abrirInvitacion");
+        const bienvenida = document.getElementById("bienvenida");
+
+        function reproducirMusica() {
+            if (!musica) return;
+
+            musica.volume = 0.30;
+
+            const promesa = musica.play();
+
+            if (promesa !== undefined) {
+                promesa.then(() => {
+                    if (play) play.textContent = "❚❚";
+                }).catch(() => {
+                    /* El navegador puede bloquear audio si no hubo interacción. */
+                });
+            }
+        }
+
+        if (play && musica) {
+            play.addEventListener("click", () => {
+                if (musica.paused) {
+                    reproducirMusica();
+                } else {
+                    musica.pause();
+                    play.textContent = "▶";
+                }
+            });
+
+            musica.addEventListener("play", () => {
+                play.textContent = "❚❚";
+            });
+
+            musica.addEventListener("pause", () => {
+                play.textContent = "▶";
+            });
+        }
+
+
+        /* ==========================================
+           ABRIR INVITACIÓN
+        ========================================== */
+
+        if (botonAbrir) {
+            botonAbrir.addEventListener("click", () => {
+
+                // El clic del usuario permite iniciar el audio en el navegador.
+                reproducirMusica();
+
+                // La portada NO desaparece: simplemente bajamos al contenido.
+                if (bienvenida) {
+                    bienvenida.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>
